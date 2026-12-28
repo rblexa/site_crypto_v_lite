@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(self["webpackChunkcryptotransaction"])?self["webpackChunkcryptotransaction"]:self["webpackChunkcryptotransaction"]=[]).push([[594],{1749:function(t,n,r){r.r(n),r.d(n,{default:function(){return i}});var a=function(){var t=this;t._self._c;return t._m(0)},s=[function(){var t=this,n=t._self._c;return n("div",{staticClass:"about"},[n("h1",[t._v("This is an about page")])])}],u=r(1656),c={},e=u.A(c,a,s,!1,null,null,null),i=e.exports}}]);
+//# sourceMappingURL=about.001cb6a0.js.map
